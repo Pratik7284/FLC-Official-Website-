@@ -1,0 +1,24 @@
+{
+  "project": "Four Leaf Clover Media Solutions LLP Website",
+  "version": "1.0",
+  "created": "2026-12-07",
+  "documents": [
+    "README.md",
+    "01_PROJECT_BRIEF.md",
+    "02_COMPANY_PROFILE_AND_SOURCE_CONTENT.md",
+    "03_PRD_PRODUCT_REQUIREMENTS.md",
+    "04_DRD_DESIGN_REQUIREMENTS.md",
+    "05_SITEMAP_AND_CONTENT_SPEC.md",
+    "06_TECHNICAL_ARCHITECTURE.md",
+    "07_COMPONENT_AND_MOTION_SPEC.md",
+    "08_ASSETS_AND_CONTENT_REGISTER.md",
+    "09_SEO_AND_SEARCH_CONSOLE.md",
+    "10_INTEGRATIONS_AND_FORMS.md",
+    "11_SECURITY_PRIVACY_AND_COMPLIANCE.md",
+    "12_QA_TESTING_AND_ACCEPTANCE.md",
+    "13_DEPLOYMENT_AND_OPERATIONS.md",
+    "14_OPEN_QUESTIONS_AND_DECISIONS.md",
+    "15_MASTER_BUILD_PROMPT.md"
+  ],
+  "status": "Discovery and planning; not yet approved for implementation"
+}
